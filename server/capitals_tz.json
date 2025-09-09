@@ -1,0 +1,1022 @@
+[
+  {
+    "country": "Algeria",
+    "capital": "Algiers",
+    "tzid": "Africa/Algiers"
+  },
+  {
+    "country": "Angola",
+    "capital": "Luanda",
+    "tzid": "Africa/Luanda"
+  },
+  {
+    "country": "Benin",
+    "capital": "Porto-Novo",
+    "tzid": "Africa/Porto-Novo"
+  },
+  {
+    "country": "Botswana",
+    "capital": "Gaborone",
+    "tzid": "Africa/Gaborone"
+  },
+  {
+    "country": "Burkina Faso",
+    "capital": "Ouagadougou",
+    "tzid": "Africa/Ouagadougou"
+  },
+  {
+    "country": "Burundi",
+    "capital": "Gitega",
+    "tzid": "Africa/Bujumbura"
+  },
+  {
+    "country": "Cabo Verde",
+    "capital": "Praia",
+    "tzid": "Atlantic/Cape_Verde"
+  },
+  {
+    "country": "Cameroon",
+    "capital": "Yaoundé",
+    "tzid": "Africa/Douala"
+  },
+  {
+    "country": "Central African Republic",
+    "capital": "Bangui",
+    "tzid": "Africa/Bangui"
+  },
+  {
+    "country": "Chad",
+    "capital": "N'Djamena",
+    "tzid": "Africa/Ndjamena"
+  },
+  {
+    "country": "Comoros",
+    "capital": "Moroni",
+    "tzid": "Indian/Comoro"
+  },
+  {
+    "country": "Congo (Republic of the)",
+    "capital": "Brazzaville",
+    "tzid": "Africa/Brazzaville"
+  },
+  {
+    "country": "Congo (Democratic Republic of the)",
+    "capital": "Kinshasa",
+    "tzid": "Africa/Kinshasa"
+  },
+  {
+    "country": "Côte d’Ivoire",
+    "capital": "Yamoussoukro",
+    "tzid": "Africa/Abidjan"
+  },
+  {
+    "country": "Djibouti",
+    "capital": "Djibouti",
+    "tzid": "Africa/Djibouti"
+  },
+  {
+    "country": "Egypt",
+    "capital": "Cairo",
+    "tzid": "Africa/Cairo"
+  },
+  {
+    "country": "Equatorial Guinea",
+    "capital": "Malabo",
+    "tzid": "Africa/Malabo"
+  },
+  {
+    "country": "Eritrea",
+    "capital": "Asmara",
+    "tzid": "Africa/Asmara"
+  },
+  {
+    "country": "Eswatini",
+    "capital": "Mbabane",
+    "tzid": "Africa/Mbabane"
+  },
+  {
+    "country": "Ethiopia",
+    "capital": "Addis Ababa",
+    "tzid": "Africa/Addis_Ababa"
+  },
+  {
+    "country": "Gabon",
+    "capital": "Libreville",
+    "tzid": "Africa/Libreville"
+  },
+  {
+    "country": "Gambia",
+    "capital": "Banjul",
+    "tzid": "Africa/Banjul"
+  },
+  {
+    "country": "Ghana",
+    "capital": "Accra",
+    "tzid": "Africa/Accra"
+  },
+  {
+    "country": "Guinea",
+    "capital": "Conakry",
+    "tzid": "Africa/Conakry"
+  },
+  {
+    "country": "Guinea-Bissau",
+    "capital": "Bissau",
+    "tzid": "Africa/Bissau"
+  },
+  {
+    "country": "Kenya",
+    "capital": "Nairobi",
+    "tzid": "Africa/Nairobi"
+  },
+  {
+    "country": "Lesotho",
+    "capital": "Maseru",
+    "tzid": "Africa/Maseru"
+  },
+  {
+    "country": "Liberia",
+    "capital": "Monrovia",
+    "tzid": "Africa/Monrovia"
+  },
+  {
+    "country": "Libya",
+    "capital": "Tripoli",
+    "tzid": "Africa/Tripoli"
+  },
+  {
+    "country": "Madagascar",
+    "capital": "Antananarivo",
+    "tzid": "Indian/Antananarivo"
+  },
+  {
+    "country": "Malawi",
+    "capital": "Lilongwe",
+    "tzid": "Africa/Blantyre"
+  },
+  {
+    "country": "Mali",
+    "capital": "Bamako",
+    "tzid": "Africa/Bamako"
+  },
+  {
+    "country": "Mauritania",
+    "capital": "Nouakchott",
+    "tzid": "Africa/Nouakchott"
+  },
+  {
+    "country": "Mauritius",
+    "capital": "Port Louis",
+    "tzid": "Indian/Mauritius"
+  },
+  {
+    "country": "Morocco",
+    "capital": "Rabat",
+    "tzid": "Africa/Casablanca"
+  },
+  {
+    "country": "Mozambique",
+    "capital": "Maputo",
+    "tzid": "Africa/Maputo"
+  },
+  {
+    "country": "Namibia",
+    "capital": "Windhoek",
+    "tzid": "Africa/Windhoek"
+  },
+  {
+    "country": "Niger",
+    "capital": "Niamey",
+    "tzid": "Africa/Niamey"
+  },
+  {
+    "country": "Nigeria",
+    "capital": "Abuja",
+    "tzid": "Africa/Lagos"
+  },
+  {
+    "country": "Rwanda",
+    "capital": "Kigali",
+    "tzid": "Africa/Kigali"
+  },
+  {
+    "country": "São Tomé and Príncipe",
+    "capital": "São Tomé",
+    "tzid": "Africa/Sao_Tome"
+  },
+  {
+    "country": "Senegal",
+    "capital": "Dakar",
+    "tzid": "Africa/Dakar"
+  },
+  {
+    "country": "Seychelles",
+    "capital": "Victoria",
+    "tzid": "Indian/Mahe"
+  },
+  {
+    "country": "Sierra Leone",
+    "capital": "Freetown",
+    "tzid": "Africa/Freetown"
+  },
+  {
+    "country": "Somalia",
+    "capital": "Mogadishu",
+    "tzid": "Africa/Mogadishu"
+  },
+  {
+    "country": "South Africa",
+    "capital": "Pretoria",
+    "tzid": "Africa/Johannesburg"
+  },
+  {
+    "country": "South Sudan",
+    "capital": "Juba",
+    "tzid": "Africa/Juba"
+  },
+  {
+    "country": "Sudan",
+    "capital": "Khartoum",
+    "tzid": "Africa/Khartoum"
+  },
+  {
+    "country": "Tanzania",
+    "capital": "Dodoma",
+    "tzid": "Africa/Dar_es_Salaam"
+  },
+  {
+    "country": "Togo",
+    "capital": "Lomé",
+    "tzid": "Africa/Lome"
+  },
+  {
+    "country": "Tunisia",
+    "capital": "Tunis",
+    "tzid": "Africa/Tunis"
+  },
+  {
+    "country": "Uganda",
+    "capital": "Kampala",
+    "tzid": "Africa/Kampala"
+  },
+  {
+    "country": "Zambia",
+    "capital": "Lusaka",
+    "tzid": "Africa/Lusaka"
+  },
+  {
+    "country": "Zimbabwe",
+    "capital": "Harare",
+    "tzid": "Africa/Harare"
+  },
+  {
+    "country": "Afghanistan",
+    "capital": "Kabul",
+    "tzid": "Asia/Kabul"
+  },
+  {
+    "country": "Armenia",
+    "capital": "Yerevan",
+    "tzid": "Asia/Yerevan"
+  },
+  {
+    "country": "Azerbaijan",
+    "capital": "Baku",
+    "tzid": "Asia/Baku"
+  },
+  {
+    "country": "Bahrain",
+    "capital": "Manama",
+    "tzid": "Asia/Bahrain"
+  },
+  {
+    "country": "Bangladesh",
+    "capital": "Dhaka",
+    "tzid": "Asia/Dhaka"
+  },
+  {
+    "country": "Bhutan",
+    "capital": "Thimphu",
+    "tzid": "Asia/Thimphu"
+  },
+  {
+    "country": "Brunei",
+    "capital": "Bandar Seri Begawan",
+    "tzid": "Asia/Brunei"
+  },
+  {
+    "country": "Cambodia",
+    "capital": "Phnom Penh",
+    "tzid": "Asia/Phnom_Penh"
+  },
+  {
+    "country": "China",
+    "capital": "Beijing",
+    "tzid": "Asia/Shanghai"
+  },
+  {
+    "country": "Georgia",
+    "capital": "Tbilisi",
+    "tzid": "Asia/Tbilisi"
+  },
+  {
+    "country": "India",
+    "capital": "New Delhi",
+    "tzid": "Asia/Kolkata"
+  },
+  {
+    "country": "Indonesia",
+    "capital": "Jakarta",
+    "tzid": "Asia/Jakarta"
+  },
+  {
+    "country": "Iran",
+    "capital": "Tehran",
+    "tzid": "Asia/Tehran"
+  },
+  {
+    "country": "Iraq",
+    "capital": "Baghdad",
+    "tzid": "Asia/Baghdad"
+  },
+  {
+    "country": "Israel",
+    "capital": "Jerusalem",
+    "tzid": "Asia/Jerusalem"
+  },
+  {
+    "country": "Japan",
+    "capital": "Tokyo",
+    "tzid": "Asia/Tokyo"
+  },
+  {
+    "country": "Jordan",
+    "capital": "Amman",
+    "tzid": "Asia/Amman"
+  },
+  {
+    "country": "Kazakhstan",
+    "capital": "Astana",
+    "tzid": "Asia/Almaty"
+  },
+  {
+    "country": "Kuwait",
+    "capital": "Kuwait City",
+    "tzid": "Asia/Kuwait"
+  },
+  {
+    "country": "Kyrgyzstan",
+    "capital": "Bishkek",
+    "tzid": "Asia/Bishkek"
+  },
+  {
+    "country": "Laos",
+    "capital": "Vientiane",
+    "tzid": "Asia/Vientiane"
+  },
+  {
+    "country": "Lebanon",
+    "capital": "Beirut",
+    "tzid": "Asia/Beirut"
+  },
+  {
+    "country": "Malaysia",
+    "capital": "Kuala Lumpur",
+    "tzid": "Asia/Kuala_Lumpur"
+  },
+  {
+    "country": "Maldives",
+    "capital": "Malé",
+    "tzid": "Indian/Maldives"
+  },
+  {
+    "country": "Mongolia",
+    "capital": "Ulaanbaatar",
+    "tzid": "Asia/Ulaanbaatar"
+  },
+  {
+    "country": "Myanmar",
+    "capital": "Naypyidaw",
+    "tzid": "Asia/Yangon"
+  },
+  {
+    "country": "Nepal",
+    "capital": "Kathmandu",
+    "tzid": "Asia/Kathmandu"
+  },
+  {
+    "country": "North Korea",
+    "capital": "Pyongyang",
+    "tzid": "Asia/Pyongyang"
+  },
+  {
+    "country": "Oman",
+    "capital": "Muscat",
+    "tzid": "Asia/Muscat"
+  },
+  {
+    "country": "Pakistan",
+    "capital": "Islamabad",
+    "tzid": "Asia/Karachi"
+  },
+  {
+    "country": "Philippines",
+    "capital": "Manila",
+    "tzid": "Asia/Manila"
+  },
+  {
+    "country": "Qatar",
+    "capital": "Doha",
+    "tzid": "Asia/Qatar"
+  },
+  {
+    "country": "Saudi Arabia",
+    "capital": "Riyadh",
+    "tzid": "Asia/Riyadh"
+  },
+  {
+    "country": "Singapore",
+    "capital": "Singapore",
+    "tzid": "Asia/Singapore"
+  },
+  {
+    "country": "South Korea",
+    "capital": "Seoul",
+    "tzid": "Asia/Seoul"
+  },
+  {
+    "country": "Sri Lanka",
+    "capital": "Sri Jayawardenepura Kotte",
+    "tzid": "Asia/Colombo"
+  },
+  {
+    "country": "Syria",
+    "capital": "Damascus",
+    "tzid": "Asia/Damascus"
+  },
+  {
+    "country": "Tajikistan",
+    "capital": "Dushanbe",
+    "tzid": "Asia/Dushanbe"
+  },
+  {
+    "country": "Thailand",
+    "capital": "Bangkok",
+    "tzid": "Asia/Bangkok"
+  },
+  {
+    "country": "Timor-Leste",
+    "capital": "Dili",
+    "tzid": "Asia/Dili"
+  },
+  {
+    "country": "Turkey",
+    "capital": "Ankara",
+    "tzid": "Europe/Istanbul"
+  },
+  {
+    "country": "Turkmenistan",
+    "capital": "Ashgabat",
+    "tzid": "Asia/Ashgabat"
+  },
+  {
+    "country": "United Arab Emirates",
+    "capital": "Abu Dhabi",
+    "tzid": "Asia/Dubai"
+  },
+  {
+    "country": "Uzbekistan",
+    "capital": "Tashkent",
+    "tzid": "Asia/Tashkent"
+  },
+  {
+    "country": "Vietnam",
+    "capital": "Hanoi",
+    "tzid": "Asia/Ho_Chi_Minh"
+  },
+  {
+    "country": "Yemen",
+    "capital": "Sana'a",
+    "tzid": "Asia/Aden"
+  },
+  {
+    "country": "Albania",
+    "capital": "Tirana",
+    "tzid": "Europe/Tirane"
+  },
+  {
+    "country": "Andorra",
+    "capital": "Andorra la Vella",
+    "tzid": "Europe/Andorra"
+  },
+  {
+    "country": "Austria",
+    "capital": "Vienna",
+    "tzid": "Europe/Vienna"
+  },
+  {
+    "country": "Belarus",
+    "capital": "Minsk",
+    "tzid": "Europe/Minsk"
+  },
+  {
+    "country": "Belgium",
+    "capital": "Brussels",
+    "tzid": "Europe/Brussels"
+  },
+  {
+    "country": "Bosnia and Herzegovina",
+    "capital": "Sarajevo",
+    "tzid": "Europe/Sarajevo"
+  },
+  {
+    "country": "Bulgaria",
+    "capital": "Sofia",
+    "tzid": "Europe/Sofia"
+  },
+  {
+    "country": "Croatia",
+    "capital": "Zagreb",
+    "tzid": "Europe/Zagreb"
+  },
+  {
+    "country": "Cyprus",
+    "capital": "Nicosia",
+    "tzid": "Asia/Nicosia"
+  },
+  {
+    "country": "Czechia",
+    "capital": "Prague",
+    "tzid": "Europe/Prague"
+  },
+  {
+    "country": "Denmark",
+    "capital": "Copenhagen",
+    "tzid": "Europe/Copenhagen"
+  },
+  {
+    "country": "Estonia",
+    "capital": "Tallinn",
+    "tzid": "Europe/Tallinn"
+  },
+  {
+    "country": "Finland",
+    "capital": "Helsinki",
+    "tzid": "Europe/Helsinki"
+  },
+  {
+    "country": "France",
+    "capital": "Paris",
+    "tzid": "Europe/Paris"
+  },
+  {
+    "country": "Germany",
+    "capital": "Berlin",
+    "tzid": "Europe/Berlin"
+  },
+  {
+    "country": "Greece",
+    "capital": "Athens",
+    "tzid": "Europe/Athens"
+  },
+  {
+    "country": "Hungary",
+    "capital": "Budapest",
+    "tzid": "Europe/Budapest"
+  },
+  {
+    "country": "Iceland",
+    "capital": "Reykjavík",
+    "tzid": "Atlantic/Reykjavik"
+  },
+  {
+    "country": "Ireland",
+    "capital": "Dublin",
+    "tzid": "Europe/Dublin"
+  },
+  {
+    "country": "Italy",
+    "capital": "Rome",
+    "tzid": "Europe/Rome"
+  },
+  {
+    "country": "Latvia",
+    "capital": "Riga",
+    "tzid": "Europe/Riga"
+  },
+  {
+    "country": "Liechtenstein",
+    "capital": "Vaduz",
+    "tzid": "Europe/Zurich"
+  },
+  {
+    "country": "Lithuania",
+    "capital": "Vilnius",
+    "tzid": "Europe/Vilnius"
+  },
+  {
+    "country": "Luxembourg",
+    "capital": "Luxembourg",
+    "tzid": "Europe/Luxembourg"
+  },
+  {
+    "country": "Malta",
+    "capital": "Valletta",
+    "tzid": "Europe/Malta"
+  },
+  {
+    "country": "Moldova",
+    "capital": "Chișinău",
+    "tzid": "Europe/Chisinau"
+  },
+  {
+    "country": "Monaco",
+    "capital": "Monaco",
+    "tzid": "Europe/Monaco"
+  },
+  {
+    "country": "Montenegro",
+    "capital": "Podgorica",
+    "tzid": "Europe/Belgrade"
+  },
+  {
+    "country": "Netherlands",
+    "capital": "Amsterdam",
+    "tzid": "Europe/Amsterdam"
+  },
+  {
+    "country": "North Macedonia",
+    "capital": "Skopje",
+    "tzid": "Europe/Skopje"
+  },
+  {
+    "country": "Norway",
+    "capital": "Oslo",
+    "tzid": "Europe/Oslo"
+  },
+  {
+    "country": "Poland",
+    "capital": "Warsaw",
+    "tzid": "Europe/Warsaw"
+  },
+  {
+    "country": "Portugal",
+    "capital": "Lisbon",
+    "tzid": "Europe/Lisbon"
+  },
+  {
+    "country": "Romania",
+    "capital": "Bucharest",
+    "tzid": "Europe/Bucharest"
+  },
+  {
+    "country": "Russia",
+    "capital": "Moscow",
+    "tzid": "Europe/Moscow"
+  },
+  {
+    "country": "San Marino",
+    "capital": "San Marino",
+    "tzid": "Europe/Rome"
+  },
+  {
+    "country": "Serbia",
+    "capital": "Belgrade",
+    "tzid": "Europe/Belgrade"
+  },
+  {
+    "country": "Slovakia",
+    "capital": "Bratislava",
+    "tzid": "Europe/Bratislava"
+  },
+  {
+    "country": "Slovenia",
+    "capital": "Ljubljana",
+    "tzid": "Europe/Ljubljana"
+  },
+  {
+    "country": "Spain",
+    "capital": "Madrid",
+    "tzid": "Europe/Madrid"
+  },
+  {
+    "country": "Sweden",
+    "capital": "Stockholm",
+    "tzid": "Europe/Stockholm"
+  },
+  {
+    "country": "Switzerland",
+    "capital": "Bern",
+    "tzid": "Europe/Zurich"
+  },
+  {
+    "country": "Ukraine",
+    "capital": "Kyiv",
+    "tzid": "Europe/Kyiv"
+  },
+  {
+    "country": "United Kingdom",
+    "capital": "London",
+    "tzid": "Europe/London"
+  },
+  {
+    "country": "Antigua and Barbuda",
+    "capital": "St. John's",
+    "tzid": "America/Antigua"
+  },
+  {
+    "country": "Argentina",
+    "capital": "Buenos Aires",
+    "tzid": "America/Argentina/Buenos_Aires"
+  },
+  {
+    "country": "Bahamas",
+    "capital": "Nassau",
+    "tzid": "America/Nassau"
+  },
+  {
+    "country": "Barbados",
+    "capital": "Bridgetown",
+    "tzid": "America/Barbados"
+  },
+  {
+    "country": "Belize",
+    "capital": "Belmopan",
+    "tzid": "America/Belize"
+  },
+  {
+    "country": "Bolivia",
+    "capital": "Sucre",
+    "tzid": "America/La_Paz"
+  },
+  {
+    "country": "Brazil",
+    "capital": "Brasília",
+    "tzid": "America/Sao_Paulo"
+  },
+  {
+    "country": "Canada",
+    "capital": "Ottawa",
+    "tzid": "America/Toronto"
+  },
+  {
+    "country": "Chile",
+    "capital": "Santiago",
+    "tzid": "America/Santiago"
+  },
+  {
+    "country": "Colombia",
+    "capital": "Bogotá",
+    "tzid": "America/Bogota"
+  },
+  {
+    "country": "Costa Rica",
+    "capital": "San José",
+    "tzid": "America/Costa_Rica"
+  },
+  {
+    "country": "Cuba",
+    "capital": "Havana",
+    "tzid": "America/Havana"
+  },
+  {
+    "country": "Dominica",
+    "capital": "Roseau",
+    "tzid": "America/Dominica"
+  },
+  {
+    "country": "Dominican Republic",
+    "capital": "Santo Domingo",
+    "tzid": "America/Santo_Domingo"
+  },
+  {
+    "country": "Ecuador",
+    "capital": "Quito",
+    "tzid": "America/Guayaquil"
+  },
+  {
+    "country": "El Salvador",
+    "capital": "San Salvador",
+    "tzid": "America/El_Salvador"
+  },
+  {
+    "country": "Grenada",
+    "capital": "St. George's",
+    "tzid": "America/Grenada"
+  },
+  {
+    "country": "Guatemala",
+    "capital": "Guatemala City",
+    "tzid": "America/Guatemala"
+  },
+  {
+    "country": "Guyana",
+    "capital": "Georgetown",
+    "tzid": "America/Guyana"
+  },
+  {
+    "country": "Haiti",
+    "capital": "Port-au-Prince",
+    "tzid": "America/Port-au-Prince"
+  },
+  {
+    "country": "Honduras",
+    "capital": "Tegucigalpa",
+    "tzid": "America/Tegucigalpa"
+  },
+  {
+    "country": "Jamaica",
+    "capital": "Kingston",
+    "tzid": "America/Jamaica"
+  },
+  {
+    "country": "Mexico",
+    "capital": "Mexico City",
+    "tzid": "America/Mexico_City"
+  },
+  {
+    "country": "Nicaragua",
+    "capital": "Managua",
+    "tzid": "America/Managua"
+  },
+  {
+    "country": "Panama",
+    "capital": "Panama City",
+    "tzid": "America/Panama"
+  },
+  {
+    "country": "Paraguay",
+    "capital": "Asunción",
+    "tzid": "America/Asuncion"
+  },
+  {
+    "country": "Peru",
+    "capital": "Lima",
+    "tzid": "America/Lima"
+  },
+  {
+    "country": "Saint Kitts and Nevis",
+    "capital": "Basseterre",
+    "tzid": "America/St_Kitts"
+  },
+  {
+    "country": "Saint Lucia",
+    "capital": "Castries",
+    "tzid": "America/St_Lucia"
+  },
+  {
+    "country": "Saint Vincent and the Grenadines",
+    "capital": "Kingstown",
+    "tzid": "America/St_Vincent"
+  },
+  {
+    "country": "Suriname",
+    "capital": "Paramaribo",
+    "tzid": "America/Paramaribo"
+  },
+  {
+    "country": "Trinidad and Tobago",
+    "capital": "Port of Spain",
+    "tzid": "America/Port_of_Spain"
+  },
+  {
+    "country": "United States",
+    "capital": "Washington, D.C.",
+    "tzid": "America/New_York"
+  },
+  {
+    "country": "Uruguay",
+    "capital": "Montevideo",
+    "tzid": "America/Montevideo"
+  },
+  {
+    "country": "Venezuela",
+    "capital": "Caracas",
+    "tzid": "America/Caracas"
+  },
+  {
+    "country": "Australia",
+    "capital": "Canberra",
+    "tzid": "Australia/Sydney"
+  },
+  {
+    "country": "Fiji",
+    "capital": "Suva",
+    "tzid": "Pacific/Fiji"
+  },
+  {
+    "country": "Kiribati",
+    "capital": "South Tarawa",
+    "tzid": "Pacific/Tarawa"
+  },
+  {
+    "country": "Marshall Islands",
+    "capital": "Majuro",
+    "tzid": "Pacific/Majuro"
+  },
+  {
+    "country": "Micronesia (Federated States of)",
+    "capital": "Palikir",
+    "tzid": "Pacific/Pohnpei"
+  },
+  {
+    "country": "Nauru",
+    "capital": "Yaren (de facto)",
+    "tzid": "Pacific/Nauru"
+  },
+  {
+    "country": "New Zealand",
+    "capital": "Wellington",
+    "tzid": "Pacific/Auckland"
+  },
+  {
+    "country": "Palau",
+    "capital": "Ngerulmud",
+    "tzid": "Pacific/Palau"
+  },
+  {
+    "country": "Papua New Guinea",
+    "capital": "Port Moresby",
+    "tzid": "Pacific/Port_Moresby"
+  },
+  {
+    "country": "Samoa",
+    "capital": "Apia",
+    "tzid": "Pacific/Apia"
+  },
+  {
+    "country": "Solomon Islands",
+    "capital": "Honiara",
+    "tzid": "Pacific/Guadalcanal"
+  },
+  {
+    "country": "Tonga",
+    "capital": "Nuku'alofa",
+    "tzid": "Pacific/Tongatapu"
+  },
+  {
+    "country": "Tuvalu",
+    "capital": "Funafuti",
+    "tzid": "Pacific/Funafuti"
+  },
+  {
+    "country": "Vanuatu",
+    "capital": "Port Vila",
+    "tzid": "Pacific/Efate"
+  },
+  {
+    "country": "Holy See",
+    "capital": "Vatican City",
+    "tzid": "Europe/Rome"
+  },
+  {
+    "country": "Palestine",
+    "capital": "Ramallah",
+    "tzid": "Asia/Hebron"
+  },
+  {
+    "country": "Kosovo",
+    "capital": "Pristina",
+    "tzid": "Europe/Belgrade"
+  },
+  {
+    "country": "Taiwan",
+    "capital": "Taipei",
+    "tzid": "Asia/Taipei"
+  },
+  {
+    "country": "Western Sahara (SADR)",
+    "capital": "El Aaiún",
+    "tzid": "Africa/El_Aaiun"
+  },
+  {
+    "country": "Northern Cyprus",
+    "capital": "North Nicosia",
+    "tzid": "Asia/Nicosia"
+  },
+  {
+    "country": "South Ossetia",
+    "capital": "Tskhinvali",
+    "tzid": "Europe/Moscow"
+  },
+  {
+    "country": "Abkhazia",
+    "capital": "Sukhumi",
+    "tzid": "Europe/Moscow"
+  },
+  {
+    "country": "Transnistria",
+    "capital": "Tiraspol",
+    "tzid": "Europe/Chisinau"
+  },
+  {
+    "country": "Artsakh (Nagorno-Karabakh)",
+    "capital": "Stepanakert",
+    "tzid": "Asia/Yerevan"
+  },
+  {
+    "country": "Somaliland",
+    "capital": "Hargeisa",
+    "tzid": "Africa/Mogadishu"
+  }
+]
